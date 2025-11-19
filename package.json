@@ -4,19 +4,28 @@
   "description": "A chatbot project utilizing NLP techniques.",
   "main": "index.js",
   "scripts": {
-    "test": "echo 'Error: no test specified' && exit 1"
+    "test": "echo 'Error: no test specified' && exit 1",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "start": "node server.js"
   },
   "keywords": [
     "chatbot",
     "nlp",
     "natural language processing"
   ],
-  "author": "Your Name",
+  "author": "Jeremiah Robert",
   "license": "MIT",
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@eslint/js": "^9.39.1",
     "eslint": "^9.39.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.4",
+    "globals": "^16.5.0",
     "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
   }
 }
